@@ -1,0 +1,529 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="个人简历 - 专业的Web开发工程师">
+    <meta name="keywords" content="简历,个人网站,Web开发">
+    <meta name="author" content="Your Name">
+
+    <title>个人简历 | Your Name</title>
+
+    <!-- 样式表 -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+
+    <!-- Font Awesome 图标库 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- 导航栏 -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <div class="nav-brand">
+                <!-- TODO: 替换为你的名字或Logo -->
+                <a href="#home">Your Name</a>
+            </div>
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="#home" class="nav-link">首页</a></li>
+                <li><a href="#about" class="nav-link">关于</a></li>
+                <li><a href="#skills" class="nav-link">技能</a></li>
+                <li><a href="#experience" class="nav-link">经历</a></li>
+                <li><a href="#projects" class="nav-link">项目</a></li>
+                <li><a href="#contact" class="nav-link">联系</a></li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section - 个人介绍 -->
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <!-- TODO: 替换为你的个人信息 -->
+                    <h1 class="hero-title">你好，我是 <span class="highlight">张三</span></h1>
+                    <h2 class="hero-subtitle">
+                        <span class="typing-text" id="typing-text">全栈开发工程师</span>
+                    </h2>
+                    <p class="hero-description">
+                        <!-- TODO: 替换为你的个人简介 -->
+                        热衷于构建优雅且高性能的Web应用，拥有5年以上开发经验，
+                        专注于前端技术和用户体验优化。
+                    </p>
+                    <div class="hero-buttons">
+                        <a href="#contact" class="btn btn-primary">联系我</a>
+                        <a href="assets/resume.pdf" class="btn btn-secondary" download>
+                            <i class="fas fa-download"></i> 下载简历
+                        </a>
+                    </div>
+                    <div class="social-links">
+                        <!-- TODO: 替换为你的社交媒体链接 -->
+                        <a href="https://github.com/yourusername" target="_blank" aria-label="GitHub">
+                            <i class="fab fa-github"></i>
+                        </a>
+                        <a href="https://linkedin.com/in/yourusername" target="_blank" aria-label="LinkedIn">
+                            <i class="fab fa-linkedin"></i>
+                        </a>
+                        <a href="mailto:your.email@example.com" aria-label="Email">
+                            <i class="fas fa-envelope"></i>
+                        </a>
+                        <a href="https://twitter.com/yourusername" target="_blank" aria-label="Twitter">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <!-- TODO: 替换为你的头像图片 -->
+                    <div class="avatar-wrapper">
+                        <img src="images/avatar.jpg" alt="个人头像" class="avatar" onerror="this.src='https://via.placeholder.com/300x300?text=Your+Photo'">
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-down">
+            <a href="#about">
+                <i class="fas fa-chevron-down"></i>
+            </a>
+        </div>
+    </section>
+
+    <!-- About Section - 关于我 -->
+    <section id="about" class="about section">
+        <div class="container">
+            <h2 class="section-title">关于我</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <!-- TODO: 替换为你的详细介绍 -->
+                    <p>
+                        我是一名充满热情的全栈开发工程师，专注于创建高质量的Web应用程序。
+                        我相信代码不仅要运行良好，更要简洁优雅、易于维护。
+                    </p>
+                    <p>
+                        在过去的几年里，我参与了多个大型项目的开发，从前端界面到后端服务，
+                        积累了丰富的实战经验。我热爱学习新技术，并喜欢将它们应用到实际项目中。
+                    </p>
+                    <div class="about-info">
+                        <div class="info-item">
+                            <i class="fas fa-user"></i>
+                            <span><strong>姓名：</strong>张三</span>
+                        </div>
+                        <div class="info-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span><strong>位置：</strong>北京，中国</span>
+                        </div>
+                        <div class="info-item">
+                            <i class="fas fa-briefcase"></i>
+                            <span><strong>经验：</strong>5+ 年</span>
+                        </div>
+                        <div class="info-item">
+                            <i class="fas fa-graduation-cap"></i>
+                            <span><strong>学历：</strong>本科 - 计算机科学</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section - 技能清单 -->
+    <section id="skills" class="skills section">
+        <div class="container">
+            <h2 class="section-title">技能清单</h2>
+            <p class="section-subtitle">我精通的技术栈和工具</p>
+
+            <div class="skills-grid">
+                <!-- 前端技能 -->
+                <div class="skill-category">
+                    <h3 class="category-title">
+                        <i class="fas fa-palette"></i> 前端开发
+                    </h3>
+                    <div class="skill-tags">
+                        <!-- TODO: 根据你的实际技能修改 -->
+                        <span class="skill-tag">
+                            <i class="fab fa-html5"></i> HTML5
+                        </span>
+                        <span class="skill-tag">
+                            <i class="fab fa-css3-alt"></i> CSS3
+                        </span>
+                        <span class="skill-tag">
+                            <i class="fab fa-js"></i> JavaScript
+                        </span>
+                        <span class="skill-tag">
+                            <i class="fab fa-react"></i> React
+                        </span>
+                        <span class="skill-tag">
+                            <i class="fab fa-vuejs"></i> Vue.js
+                        </span>
+                        <span class="skill-tag">
+                            <i class="fas fa-code"></i> TypeScript
+                        </span>
+                    </div>
+                </div>
+
+                <!-- 后端技能 -->
+                <div class="skill-category">
+                    <h3 class="category-title">
+                        <i class="fas fa-server"></i> 后端开发
+                    </h3>
+                    <div class="skill-tags">
+                        <!-- TODO: 根据你的实际技能修改 -->
+                        <span class="skill-tag">
+                            <i class="fab fa-node-js"></i> Node.js
+                        </span>
+                        <span class="skill-tag">
+                            <i class="fab fa-python"></i> Python
+                        </span>
+                        <span class="skill-tag">
+                            <i class="fas fa-database"></i> MySQL
+                        </span>
+                        <span class="skill-tag">
+                            <i class="fas fa-database"></i> MongoDB
+                        </span>
+                        <span class="skill-tag">
+                            <i class="fas fa-fire"></i> Redis
+                        </span>
+                    </div>
+                </div>
+
+                <!-- 工具技能 -->
+                <div class="skill-category">
+                    <h3 class="category-title">
+                        <i class="fas fa-tools"></i> 开发工具
+                    </h3>
+                    <div class="skill-tags">
+                        <!-- TODO: 根据你的实际技能修改 -->
+                        <span class="skill-tag">
+                            <i class="fab fa-git-alt"></i> Git
+                        </span>
+                        <span class="skill-tag">
+                            <i class="fab fa-docker"></i> Docker
+                        </span>
+                        <span class="skill-tag">
+                            <i class="fab fa-webpack"></i> Webpack
+                        </span>
+                        <span class="skill-tag">
+                            <i class="fas fa-terminal"></i> Linux
+                        </span>
+                        <span class="skill-tag">
+                            <i class="fab fa-npm"></i> npm
+                        </span>
+                    </div>
+                </div>
+
+                <!-- 软技能 -->
+                <div class="skill-category">
+                    <h3 class="category-title">
+                        <i class="fas fa-lightbulb"></i> 软技能
+                    </h3>
+                    <div class="skill-tags">
+                        <!-- TODO: 根据你的实际情况修改 -->
+                        <span class="skill-tag">
+                            <i class="fas fa-users"></i> 团队协作
+                        </span>
+                        <span class="skill-tag">
+                            <i class="fas fa-comments"></i> 沟通能力
+                        </span>
+                        <span class="skill-tag">
+                            <i class="fas fa-project-diagram"></i> 项目管理
+                        </span>
+                        <span class="skill-tag">
+                            <i class="fas fa-puzzle-piece"></i> 问题解决
+                        </span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section - 工作经历 -->
+    <section id="experience" class="experience section">
+        <div class="container">
+            <h2 class="section-title">工作经历</h2>
+            <p class="section-subtitle">我的职业发展历程</p>
+
+            <div class="timeline">
+                <!-- TODO: 替换为你的实际工作经历 -->
+
+                <!-- 经历1 -->
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-date">2021 - 至今</div>
+                    <div class="timeline-content">
+                        <h3>高级全栈工程师</h3>
+                        <h4>ABC科技有限公司 | 北京</h4>
+                        <ul>
+                            <li>负责公司核心产品的前后端开发和架构设计</li>
+                            <li>带领5人团队完成多个重要项目的交付</li>
+                            <li>优化系统性能，将页面加载速度提升40%</li>
+                            <li>参与技术选型和代码审查，确保代码质量</li>
+                        </ul>
+                        <div class="tags">
+                            <span class="tag">React</span>
+                            <span class="tag">Node.js</span>
+                            <span class="tag">AWS</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 经历2 -->
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-date">2019 - 2021</div>
+                    <div class="timeline-content">
+                        <h3>前端开发工程师</h3>
+                        <h4>XYZ互联网公司 | 上海</h4>
+                        <ul>
+                            <li>开发和维护公司电商平台的前端系统</li>
+                            <li>实现响应式设计，支持多种设备访问</li>
+                            <li>与UI/UX团队紧密合作，提升用户体验</li>
+                            <li>编写可复用的组件库，提高开发效率</li>
+                        </ul>
+                        <div class="tags">
+                            <span class="tag">Vue.js</span>
+                            <span class="tag">TypeScript</span>
+                            <span class="tag">Sass</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 经历3 -->
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-date">2018 - 2019</div>
+                    <div class="timeline-content">
+                        <h3>初级Web开发工程师</h3>
+                        <h4>DEF软件公司 | 深圳</h4>
+                        <ul>
+                            <li>参与多个客户项目的前端开发工作</li>
+                            <li>学习和应用现代Web开发技术栈</li>
+                            <li>协助团队完成项目需求分析和技术文档编写</li>
+                        </ul>
+                        <div class="tags">
+                            <span class="tag">HTML/CSS</span>
+                            <span class="tag">JavaScript</span>
+                            <span class="tag">jQuery</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section - 项目展示 -->
+    <section id="projects" class="projects section">
+        <div class="container">
+            <h2 class="section-title">项目展示</h2>
+            <p class="section-subtitle">我参与和完成的精选项目</p>
+
+            <div class="projects-grid">
+                <!-- TODO: 替换为你的实际项目 -->
+
+                <!-- 项目1 -->
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="images/projects/project1.jpg" alt="项目1" onerror="this.src='https://via.placeholder.com/400x250?text=Project+1'">
+                        <div class="project-overlay">
+                            <div class="project-links">
+                                <a href="https://github.com/yourusername/project1" target="_blank" class="project-link">
+                                    <i class="fab fa-github"></i>
+                                </a>
+                                <a href="https://project1-demo.com" target="_blank" class="project-link">
+                                    <i class="fas fa-external-link-alt"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">电商平台前端系统</h3>
+                        <p class="project-description">
+                            一个功能完整的电商平台前端应用，包含商品浏览、购物车、
+                            订单管理等核心功能，采用React和Redux构建。
+                        </p>
+                        <div class="project-tags">
+                            <span class="tag">React</span>
+                            <span class="tag">Redux</span>
+                            <span class="tag">Ant Design</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 项目2 -->
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="images/projects/project2.jpg" alt="项目2" onerror="this.src='https://via.placeholder.com/400x250?text=Project+2'">
+                        <div class="project-overlay">
+                            <div class="project-links">
+                                <a href="https://github.com/yourusername/project2" target="_blank" class="project-link">
+                                    <i class="fab fa-github"></i>
+                                </a>
+                                <a href="https://project2-demo.com" target="_blank" class="project-link">
+                                    <i class="fas fa-external-link-alt"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">实时聊天应用</h3>
+                        <p class="project-description">
+                            基于WebSocket的实时聊天应用，支持私聊、群聊、文件传输等功能，
+                            后端使用Node.js和Socket.io实现。
+                        </p>
+                        <div class="project-tags">
+                            <span class="tag">Vue.js</span>
+                            <span class="tag">Node.js</span>
+                            <span class="tag">Socket.io</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 项目3 -->
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="images/projects/project3.jpg" alt="项目3" onerror="this.src='https://via.placeholder.com/400x250?text=Project+3'">
+                        <div class="project-overlay">
+                            <div class="project-links">
+                                <a href="https://github.com/yourusername/project3" target="_blank" class="project-link">
+                                    <i class="fab fa-github"></i>
+                                </a>
+                                <a href="https://project3-demo.com" target="_blank" class="project-link">
+                                    <i class="fas fa-external-link-alt"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">任务管理系统</h3>
+                        <p class="project-description">
+                            一个类似Trello的任务管理工具，支持拖拽排序、多人协作、
+                            权限管理等功能，提供完整的REST API。
+                        </p>
+                        <div class="project-tags">
+                            <span class="tag">React</span>
+                            <span class="tag">TypeScript</span>
+                            <span class="tag">Express</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 项目4 -->
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="images/projects/project4.jpg" alt="项目4" onerror="this.src='https://via.placeholder.com/400x250?text=Project+4'">
+                        <div class="project-overlay">
+                            <div class="project-links">
+                                <a href="https://github.com/yourusername/project4" target="_blank" class="project-link">
+                                    <i class="fab fa-github"></i>
+                                </a>
+                                <a href="https://project4-demo.com" target="_blank" class="project-link">
+                                    <i class="fas fa-external-link-alt"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">数据可视化面板</h3>
+                        <p class="project-description">
+                            企业级数据可视化大屏，实时展示业务数据和统计图表，
+                            支持自定义配置和响应式布局。
+                        </p>
+                        <div class="project-tags">
+                            <span class="tag">Vue.js</span>
+                            <span class="tag">ECharts</span>
+                            <span class="tag">D3.js</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section - 联系方式 -->
+    <section id="contact" class="contact section">
+        <div class="container">
+            <h2 class="section-title">联系我</h2>
+            <p class="section-subtitle">如果你有任何问题或合作意向，欢迎联系我</p>
+
+            <div class="contact-content">
+                <div class="contact-info">
+                    <!-- TODO: 替换为你的联系方式 -->
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>邮箱</h4>
+                            <p>your.email@example.com</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>电话</h4>
+                            <p>+86 138 0000 0000</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>位置</h4>
+                            <p>北京市朝阳区</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fab fa-weixin"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>微信</h4>
+                            <p>your_wechat_id</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-form-wrapper">
+                    <p class="form-note">
+                        <i class="fas fa-info-circle"></i>
+                        如需添加联系表单，可以集成Formspree等免费服务
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-text">
+                    <!-- TODO: 替换为你的信息 -->
+                    <p>&copy; 2024 Your Name. All rights reserved.</p>
+                    <p>Made with <i class="fas fa-heart"></i> using HTML, CSS & JavaScript</p>
+                </div>
+                <div class="footer-links">
+                    <a href="#home">返回顶部 <i class="fas fa-arrow-up"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="js/main.js"></script>
+</body>
+</html>
